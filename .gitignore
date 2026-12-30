@@ -1,0 +1,28 @@
+# Ignore everything by default so internal docs and raw source folders stay local
+*
+
+# Site files
+!.gitignore
+!index.html
+
+!css/
+!css/**
+
+!js/
+!js/**
+
+# Only assets referenced by index.html
+!Assets/
+Assets/*
+!Assets/foto.jpg
+!Assets/remotion-1.mp4
+!Assets/metadata-demo.mp4
+
+!Assets/certs/
+Assets/certs/*
+!Assets/certs/*.pdf
+
+# OS & editor junk (even inside allowed folders)
+.DS_Store
+Thumbs.db
+desktop.ini

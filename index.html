@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alvin Rizky Saputra — Network Engineer &amp; IT Support</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-weight='800' font-size='26' fill='%23F7F6F2'%3EAR%3C/text%3E%3C/svg%3E"
+  />
+  <meta
+    name="description"
+    content="Portofolio Alvin Rizky Saputra, fresh graduate S1 Teknik Komputer konsentrasi Cyber Security. Network Engineer | IT Support, dengan karya tambahan Remotion dan Auto Metadata Python."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- 4.1 Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a href="#home" class="brand" aria-label="Beranda Alvin Rizky Saputra">ALVIN RIZKY SAPUTRA</a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a
+          href="https://linkedin.com/in/alvin-saputra-0a8293388"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-linkedin-mobile"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          LinkedIn
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://linkedin.com/in/alvin-saputra-0a8293388"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-linkedin magnetic"
+          aria-label="Profil LinkedIn Alvin Rizky Saputra"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 4.2 Hero -->
+    <section class="hero" id="home">
+      <div class="hero__glow" id="heroGlow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <h1 class="hero__title">
+            Halo, saya Alvin.<br />
+            Saya membangun dan mengamankan jaringan.
+          </h1>
+          <p class="hero__subtitle">
+            Fresh graduate S1 Teknik Komputer, konsentrasi Cyber Security. Network Engineer | IT Support.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary magnetic">Lihat Proyek</a>
+            <a href="#contact" class="btn btn--secondary magnetic">Hubungi Saya</a>
+          </div>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="avatar-wrap">
+            <img
+              src="Assets/foto.jpg"
+              alt="Foto profil Alvin Rizky Saputra"
+              class="avatar"
+              width="212"
+              height="212"
+              decoding="async"
+            />
+          </div>
+          <div class="status-badge" role="status">
+            <span class="status-badge__dot" aria-hidden="true"></span>
+            <span>Open to opportunities</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.3 Tech Stack -->
+    <section class="section section--compact" id="tech-stack" aria-labelledby="tech-stack-title">
+      <div class="container reveal">
+        <h2 class="section-heading" id="tech-stack-title">Tech Stack</h2>
+        <ul class="tech-list" aria-label="Teknologi dan keahlian">
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8l4 4-4 4"/></svg>
+            Routing
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 12h.01M11 12h.01M15 12h.01M18 12h.01"/></svg>
+            Switching
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="6" rx="1"/><rect x="14" y="4" width="7" height="6" rx="1"/><rect x="8.5" y="14" width="7" height="6" rx="1"/><path d="M6.5 10v2h11v-2M12 12v2"/></svg>
+            VLAN
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="19" r="1"/></svg>
+            Wireless LAN
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/><path d="M9.5 12l1.8 1.8L14.8 10"/></svg>
+            ACL
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13m-3-3l3 3-3 3"/><path d="M20 16H7m3-3l-3 3 3 3"/></svg>
+            NAT
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v3l2 2"/></svg>
+            Nmap
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            Kali Linux
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10M14 10v10"/></svg>
+            iptables
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg>
+            Ubuntu Server
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H7a4 4 0 0 1-.8-7.92A5.5 5.5 0 0 1 16.9 9.5a4.5 4.5 0 0 1 .6 9.5z"/></svg>
+            Microsoft Azure
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9l-3 3 3 3"/><path d="M16 9l3 3-3 3"/><path d="M13 6l-2 12"/></svg>
+            Python
+          </li>
+          <li class="tech-chip">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polygon points="10 9 15 12 10 15 10 9"/></svg>
+            Remotion
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects Section: 4.4, 4.5, 4.6 stacked vertically -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-heading" id="projects-title">Proyek</h2>
+          <p class="section-sub">Fokus pada keamanan jaringan dan otomasi workflow.</p>
+        </div>
+
+        <!-- 4.4 Proyek Skripsi (kartu utama, lebar penuh) -->
+        <article class="card card--feature tilt-card reveal" aria-labelledby="skripsi-title">
+          <div class="feature-layout">
+            <div class="feature-copy">
+              <div class="card-eyebrow">Proyek Skripsi</div>
+              <h3 class="card-title card-title--lg" id="skripsi-title">
+                Moving Target Defense: Rotasi IP Dinamis dan Port Hopping
+              </h3>
+              <ul class="bullet-list">
+                <li>Mitigasi serangan reconnaissance dengan Nmap scanning</li>
+                <li>Rotasi IP dinamis dan port hopping (port 2000-9000) di server Ubuntu pada Azure</li>
+                <li>Mekanisme rotasi memakai Python dan iptables</li>
+                <li>Diuji dengan pemindaian Nmap dari Kali Linux</li>
+              </ul>
+              <div class="chip-row">
+                <span class="mini-chip">Python</span>
+                <span class="mini-chip">iptables</span>
+                <span class="mini-chip">Ubuntu Server</span>
+                <span class="mini-chip">Microsoft Azure</span>
+                <span class="mini-chip">Nmap</span>
+                <span class="mini-chip">Kali Linux</span>
+              </div>
+            </div>
+
+            <!-- Diagram interaktif: Kali Linux -> Nmap -> Server Azure -->
+            <div class="diagram-surface" aria-label="Diagram alur Moving Target Defense (ilustrasi)">
+              <div class="diagram-surface__top">
+                <span class="diagram-surface__label">Arsitektur Pengujian</span>
+                <span class="illustration-badge">ilustrasi</span>
+              </div>
+
+              <div class="mtd-flow">
+                <div class="mtd-node">
+                  <div class="mtd-node__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                  </div>
+                  <div class="mtd-node__text">
+                    <span class="mtd-node__title">Kali Linux</span>
+                    <span class="mtd-node__meta">Attacker / Tester</span>
+                  </div>
+                </div>
+
+                <div class="mtd-connector" aria-hidden="true">
+                  <span class="mtd-connector__line"></span>
+                  <span class="mtd-connector__pulse"></span>
+                  <svg class="mtd-connector__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+                </div>
+
+                <div class="mtd-node mtd-node--mid">
+                  <div class="mtd-node__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+                  </div>
+                  <div class="mtd-node__text">
+                    <span class="mtd-node__title">Nmap</span>
+                    <span class="mtd-node__meta">Reconnaissance Scan</span>
+                  </div>
+                </div>
+
+                <div class="mtd-connector" aria-hidden="true">
+                  <span class="mtd-connector__line"></span>
+                  <span class="mtd-connector__pulse mtd-connector__pulse--delay"></span>
+                  <svg class="mtd-connector__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+                </div>
+
+                <div class="mtd-node mtd-node--target">
+                  <div class="mtd-node__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H7a4 4 0 0 1-.8-7.92A5.5 5.5 0 0 1 16.9 9.5a4.5 4.5 0 0 1 .6 9.5z"/></svg>
+                  </div>
+                  <div class="mtd-node__text">
+                    <span class="mtd-node__title">Server Azure</span>
+                    <span class="mtd-node__meta">Ubuntu · Python + iptables</span>
+                  </div>
+                  <div class="mtd-target-state">
+                    <div class="state-pill">
+                      <span class="state-pill__key">IP</span>
+                      <span class="state-pill__val" id="mtdIpSlot">Dinamis (Slot A)</span>
+                    </div>
+                    <div class="state-pill">
+                      <span class="state-pill__key">Port</span>
+                      <span class="state-pill__val state-pill__val--mono" id="mtdPortValue">4821</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <p class="diagram-surface__caption">
+                Rentang port hopping: 2000–9000 · nilai yang tampil bersifat <strong>ilustrasi</strong>.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4.5 Video Animasi Remotion (blok ATAS, lebar penuh) -->
+        <article class="card card--stacked reveal" id="remotion-block" aria-labelledby="remotion-title">
+          <div class="stacked-head">
+            <div>
+              <div class="card-eyebrow">Karya Kreatif</div>
+              <h3 class="card-title" id="remotion-title">Video Animasi dengan Remotion</h3>
+              <p class="card-desc">
+                Video animasi pendek yang diproduksi secara lokal menggunakan Remotion.
+              </p>
+            </div>
+            <div class="chip-row chip-row--end">
+              <span class="mini-chip">Remotion</span>
+              <span class="mini-chip">MP4</span>
+            </div>
+          </div>
+
+          <div class="video-stage">
+            <video
+              id="remotionMainVideo"
+              class="video-player"
+              src="Assets/remotion-1.mp4"
+              controls
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              data-autoplay-visible="true"
+              aria-label="Video utama Remotion: Motion Studio"
+            >
+              Browser Anda tidak mendukung pemutaran video MP4.
+            </video>
+          </div>
+
+          <div class="video-meta-bar">
+            <span class="video-meta-bar__title">Motion Studio Animasi</span>
+            <span class="video-meta-bar__hint">Autoplay tanpa suara saat terlihat di layar</span>
+          </div>
+        </article>
+
+        <!-- 4.6 Auto Metadata (blok BAWAH, tepat setelah Remotion, lebar penuh) -->
+        <article class="card card--stacked reveal" id="metadata-block" aria-labelledby="metadata-title">
+          <div class="stacked-head">
+            <div>
+              <div class="card-eyebrow">Otomasi</div>
+              <h3 class="card-title" id="metadata-title">Auto Metadata dengan Python</h3>
+              <p class="card-desc">
+                Script Python untuk mengisi metadata file vektor, JPG, dan PNG secara otomatis.
+              </p>
+            </div>
+            <div class="chip-row chip-row--end">
+              <span class="mini-chip">Python</span>
+              <span class="mini-chip">Vektor</span>
+              <span class="mini-chip">JPG</span>
+              <span class="mini-chip">PNG</span>
+            </div>
+          </div>
+
+          <div class="video-stage">
+            <video
+              id="metadataDemoVideo"
+              class="video-player"
+              src="Assets/metadata-demo.mp4"
+              controls
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              data-autoplay-visible="true"
+              aria-label="Rekaman proses Auto Metadata dengan Python"
+            >
+              Browser Anda tidak mendukung pemutaran video MP4.
+            </video>
+          </div>
+
+          <div class="video-meta-bar">
+            <span class="video-meta-bar__title">Rekaman Proses Auto Metadata</span>
+            <span class="video-meta-bar__hint">Autoplay tanpa suara saat terlihat di layar</span>
+          </div>
+
+          <!-- Alur visual: File -> Script Python -> File dengan metadata terisi -->
+          <div class="process-flow" aria-label="Alur proses Auto Metadata">
+            <div class="process-step">
+              <span class="process-step__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </span>
+              <div>
+                <div class="process-step__title">File</div>
+                <div class="process-step__sub">Vektor, JPG, PNG</div>
+              </div>
+            </div>
+
+            <div class="process-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            </div>
+
+            <div class="process-step">
+              <span class="process-step__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-3 3 3 3"/><path d="M16 9l3 3-3 3"/><path d="M13 6l-2 12"/></svg>
+              </span>
+              <div>
+                <div class="process-step__title">Script Python</div>
+                <div class="process-step__sub">Pengisian otomatis</div>
+              </div>
+            </div>
+
+            <div class="process-arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            </div>
+
+            <div class="process-step process-step--done">
+              <span class="process-step__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
+              </span>
+              <div>
+                <div class="process-step__title">File dengan metadata terisi</div>
+                <div class="process-step__sub">Siap diunggah &amp; diindeks</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4.7 About, Pengalaman, Contact (3 kolom, di HP jadi 1 kolom) -->
+    <section class="section section--info" id="about" aria-label="Tentang, Pengalaman, dan Kontak">
+      <div class="container">
+        <div class="info-grid">
+          <!-- About -->
+          <div class="info-col reveal">
+            <h2 class="section-heading">About</h2>
+            <div class="about-block">
+              <p class="about-text">
+                Lulusan Teknik Komputer Universitas Amikom Yogyakarta (2022–2026), IPK 3,53/4,00. Memahami jaringan sejak SMK. Bahasa: Indonesia, Inggris (dasar).
+              </p>
+              <img
+                src="Assets/foto.jpg"
+                alt="Foto Alvin Rizky Saputra"
+                class="about-avatar"
+                width="52"
+                height="52"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <!-- Pengalaman -->
+          <div class="info-col reveal">
+            <h2 class="section-heading">Pengalaman</h2>
+            <div class="timeline">
+              <div class="timeline__item">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="timeline__content">
+                  <h3 class="timeline__title">Freelance Kontributor Microstock</h3>
+                  <p class="timeline__period">Januari 2026 – sekarang</p>
+
+                  <div class="stats-row">
+                    <div class="stat-item">
+                      <span class="stat-item__value" data-count-target="750" data-count-suffix="+">750+</span>
+                      <span class="stat-item__label">aset di Adobe Stock</span>
+                    </div>
+                    <div class="stat-item">
+                      <span class="stat-item__value" data-count-target="295" data-count-suffix="+">295+</span>
+                      <span class="stat-item__label">aset di Shutterstock</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact -->
+          <div class="info-col reveal" id="contact">
+            <h2 class="section-heading">Contact</h2>
+            <p class="contact-lead">Mari terhubung.</p>
+
+            <a href="mailto:f1nzwrz@gmail.com" class="btn btn--primary btn--full magnetic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <polyline points="3 7 12 13 21 7"/>
+              </svg>
+              f1nzwrz@gmail.com
+            </a>
+
+            <ul class="contact-links">
+              <li>
+                <a
+                  href="https://linkedin.com/in/alvin-saputra-0a8293388"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                  <span class="contact-link__arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://stock.adobe.com/uk/contributor/213263139/Alvin"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="3"/>
+                    <path d="M8.5 16.5L12 7.5l3.5 9"/>
+                    <path d="M9.8 13.5h4.4"/>
+                  </svg>
+                  <span>Adobe Stock</span>
+                  <span class="contact-link__arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.shutterstock.com/id/g/FinzWRZ/video"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="3"/>
+                    <path d="M8 10V8h3"/>
+                    <path d="M16 14v2h-3"/>
+                  </svg>
+                  <span>Shutterstock</span>
+                  <span class="contact-link__arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4.8 Sertifikasi (di bawah tiga kolom, daftar ringkas) -->
+        <div class="certs-section reveal" id="certifications" aria-labelledby="certs-title">
+          <div class="certs-header">
+            <h2 class="section-heading" id="certs-title">Sertifikasi</h2>
+            <p class="certs-issuer">Semua dari Cisco Networking Academy.</p>
+          </div>
+
+          <ul class="certs-list">
+            <li>
+              <a
+                href="Assets/certs/ccna-introduction-to-networks.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-row tilt-subtle"
+              >
+                <span class="cert-row__name">CCNAv7: Introduction to Networks</span>
+                <span class="cert-row__meta">
+                  <span class="cert-row__date">Jan 2024</span>
+                  <span class="cert-row__link">PDF ↗</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="Assets/certs/ccna-switching-routing-wireless-essentials.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-row tilt-subtle"
+              >
+                <span class="cert-row__name">CCNAv7: Switching, Routing, and Wireless Essentials</span>
+                <span class="cert-row__meta">
+                  <span class="cert-row__date">Feb 2024</span>
+                  <span class="cert-row__link">PDF ↗</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="Assets/certs/ccna-enterprise-networking-security-automation.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-row tilt-subtle"
+              >
+                <span class="cert-row__name">CCNAv7: Enterprise Networking, Security, and Automation</span>
+                <span class="cert-row__meta">
+                  <span class="cert-row__date">Okt 2024</span>
+                  <span class="cert-row__link">PDF ↗</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="Assets/certs/network-security.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-row tilt-subtle"
+              >
+                <span class="cert-row__name">Network Security</span>
+                <span class="cert-row__meta">
+                  <span class="cert-row__date">Jan 2026</span>
+                  <span class="cert-row__link">PDF ↗</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>&copy; 2026 Alvin Rizky Saputra</span>
+      <a href="#home" class="footer-top-link">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
